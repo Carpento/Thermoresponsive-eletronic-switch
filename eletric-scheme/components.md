@@ -2,15 +2,15 @@
 | Reference | Value | Qty | Description |
 |---|---|---:|---|
 | BT1 | 9V | 1 | 9V Battery |
-| SW1 | SW_DPST | 1 |  Switch DPST |
+| SW1 | SW_SPST | 1 | Switch SPST |
 | R1 | 330 | 1 | 330 Ω Resistor |
-| D1 | LED | 1 | Green LED |
-| K1 | Relay_DPDT | 1 | Relay DPDT |
-| R2, R3 | 10k | 2 | 10 kΩ Resistor |
-| U1 | TMP36 | 1 | Temperature Sensor [TMP36] |
-| U2 (A,B,C) | Dual_comparator | 1 | Dual comparator |
+| D1 | LED | 1 | LED |
+| TH1 | Thermistor_NTC | 1 | NTC Thermistor |
+| R2 | 10K | 1 | 10 kΩ Resistor |
+| U2 (A,B,C) | LM393 | 1 | Dual Comparator [LM393] |
+| R4 | 4.7K | 1 | 4.7 kΩ Resistor |
+| RV1 | 10K | 1 | 10 kΩ Trimmer Potentiometer |
+| R5 | 2.2K | 1 | 2.2 kΩ Resistor |
 | Q1 | NPN | 1 | NPN Transistor (BJT) |
-| RV1 | 10k | 1 | 10 kΩ Potentiometer |
-| R4 | 18k | 1 | 18 kΩ Resistor |
-| R5 | 2.2k | 1 | 2.2 kΩ Resistor |
-| D2 | Diode | 1 | Diode |
+| D2 | D | 1 | Diode |
+| K1 | G5V-2 | 1 | Relay DPDT [G5V-2] |
